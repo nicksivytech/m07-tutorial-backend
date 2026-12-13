@@ -101,4 +101,4 @@ app.get('/api/auth/profile', authenticateToken, (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(Server running on http://localhost:));
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
